@@ -21,7 +21,7 @@ class ProjectRepository:
 
         # Construir expresión de actualización dinámica
         for key, value in update_data.items():
-            if key == "projectId" or key == "updatedAt":
+            if key == "id" or key == "updatedAt":
                 continue
             
             # Manejar palabras reservadas de DynamoDB si es necesario (ej. 'name', 'url')
