@@ -35,7 +35,7 @@ class ProjectRepository:
 
         try:
             response = cls._table.update_item(
-                Key={'projectId': project_id},
+                Key={'id': project_id},
                 UpdateExpression=update_expression,
                 ExpressionAttributeNames=expression_attribute_names,
                 ExpressionAttributeValues=expression_attribute_values,
